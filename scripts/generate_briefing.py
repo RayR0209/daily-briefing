@@ -235,18 +235,79 @@ def discover_available_flash_model(api_key: str) -> str:
     return flash_ones[0] if flash_ones else (candidates[0] if candidates else "gemini-3.5-flash-lite")
 
 
-def call_gemini_generate(api_key: str, model: str, prompt: str) -> dict:
+BRIEFING_RESPONSE_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "lead_summary": {"type": "STRING"},
+        "ai_news": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "title": {"type": "STRING"},
+                    "tag": {"type": "STRING"},
+                    "summary": {"type": "STRING"},
+                    "source": {"type": "STRING"},
+                    "url": {"type": "STRING"},
+                },
+                "required": ["title", "tag", "summary", "source", "url"],
+            },
+        },
+        "github_repos": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "full_name": {"type": "STRING"},
+                    "url": {"type": "STRING"},
+                    "stars": {"type": "INTEGER"},
+                    "language": {"type": "STRING"},
+                    "title_cn": {"type": "STRING"},
+                    "highlights": {"type": "STRING"},
+                },
+                "required": ["full_name", "url", "stars", "language", "title_cn", "highlights"],
+            },
+        },
+        "pick_of_the_day": {
+            "type": "OBJECT",
+            "properties": {
+                "title": {"type": "STRING"},
+                "reason": {"type": "STRING"},
+                "url": {"type": "STRING"},
+            },
+            "required": ["title", "reason", "url"],
+        },
+    },
+    "required": ["lead_summary", "ai_news", "github_repos", "pick_of_the_day"],
+}
+
+
+def sanitize_json_text(text_out: str) -> str:
+    text_out = text_out.strip()
+    if text_out.startswith("```"):
+        text_out = re.sub(r"^```(?:json)?\s*", "", text_out)
+        text_out = re.sub(r"\s*```$", "", text_out)
+    # Remove any accidental trailing commas before } or ]
+    text_out = re.sub(r",\s*([\]}])", r"\1", text_out)
+    return text_out
+
+
+def call_gemini_generate(api_key: str, model: str, prompt: str, use_schema: bool = True) -> dict:
     url = (
         f"https://generativelanguage.googleapis.com/v1beta/models/"
         f"{urllib.parse.quote(model)}:generateContent?key={urllib.parse.quote(api_key)}"
     )
+    gen_cfg = {
+        "temperature": 0.3,
+        "maxOutputTokens": 8192,
+        "responseMimeType": "application/json",
+    }
+    if use_schema:
+        gen_cfg["responseSchema"] = BRIEFING_RESPONSE_SCHEMA
+
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.35,
-            "maxOutputTokens": 4096,
-            "responseMimeType": "application/json",
-        },
+        "generationConfig": gen_cfg,
     }
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     req = urllib.request.Request(
@@ -255,17 +316,14 @@ def call_gemini_generate(api_key: str, model: str, prompt: str) -> dict:
         headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": USER_AGENT},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=55) as resp:
+    with urllib.request.urlopen(req, timeout=65) as resp:
         raw = json.loads(resp.read().decode("utf-8", errors="replace"))
 
-    parts = raw["candidates"][0]["content"]["parts"]
+    cand = raw["candidates"][0]
+    parts = cand["content"]["parts"]
     text_out = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-    text_out = text_out.strip()
-    # Strip markdown ```json fence if model included one
-    if text_out.startswith("```"):
-        text_out = re.sub(r"^```(?:json)?\s*", "", text_out)
-        text_out = re.sub(r"\s*```$", "", text_out)
-    return json.loads(text_out)
+    cleaned = sanitize_json_text(text_out)
+    return json.loads(cleaned)
 
 
 def synthesize_with_gemini(date_str: str, raw_news: list[dict], raw_repos: list[dict]) -> tuple[dict | None, str]:
@@ -318,20 +376,28 @@ def synthesize_with_gemini(date_str: str, raw_news: list[dict], raw_repos: list[
 {json.dumps(raw_repos[:12], ensure_ascii=False)}
 """
 
-    for attempt in range(2):
-        model_to_use = preferred_model if attempt == 0 else discover_available_flash_model(api_key)
+    attempts = [
+        (preferred_model, True),
+        (preferred_model, False),
+        (None, True),
+    ]
+    for idx, (model_candidate, use_schema) in enumerate(attempts):
+        model_to_use = model_candidate or discover_available_flash_model(api_key)
         try:
-            print(f"[info] Synthesizing briefing via Gemini model: {model_to_use}")
-            result = call_gemini_generate(api_key, model_to_use, prompt)
+            print(f"[info] Synthesizing briefing via Gemini model: {model_to_use} (schema={use_schema})")
+            result = call_gemini_generate(api_key, model_to_use, prompt, use_schema=use_schema)
             if isinstance(result, dict) and result.get("ai_news") and result.get("github_repos"):
                 return result, model_to_use
         except urllib.error.HTTPError as he:
-            print(f"[warn] Gemini HTTP {he.code} on {model_to_use}: {he.reason}", file=sys.stderr)
-            if he.code not in (404, 400) or attempt == 1:
+            print(f"[warn] Gemini HTTP {he.code} on {model_to_use} (schema={use_schema}): {he.reason}", file=sys.stderr)
+            if he.code == 404 and idx == 0:
+                # Model retired/unavailable -> jump straight to auto-discovery
+                continue
+            if he.code in (401, 403, 429):
                 break
         except Exception as exc:
-            print(f"[warn] Gemini synthesis error on {model_to_use}: {exc}", file=sys.stderr)
-            break
+            print(f"[warn] Gemini synthesis error on {model_to_use} (schema={use_schema}): {exc}", file=sys.stderr)
+            continue
 
     return None, "fallback"
 
