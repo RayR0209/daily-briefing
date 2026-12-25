@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="AI 早报" />
+  <title>每日 AI 与 GitHub 热门早报</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="kicker">DAILY BRIEFING · 08:00 UTC+8</span>
+        <div class="controls">
+          <select id="date-select" class="date-select" aria-label="选择历史日期"></select>
+          <button id="btn-theme" class="icon-btn" type="button" title="切换晨读浅色 / 深夜暗色">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <h1 class="paper-title">每日 AI 与 GitHub 热门早报</h1>
+      <div class="meta-line">
+        <span id="meta-date">正在加载最新一期...</span>
+        <span>·</span>
+        <span id="meta-engine">GitHub Actions 云端自动投递</span>
+      </div>
+    </header>
+
+    <main id="content">
+      <div class="empty-state">正在同步云端早报数据...</div>
+    </main>
+
+    <footer class="footer-note">
+      <span>每日北京时间 08:00 由 GitHub Actions 云端自动更新（电脑关机亦准点送达）</span>
+      <a href="https://github.com/RayR0209/daily-briefing" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
