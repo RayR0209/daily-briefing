@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 12:31 (UTC+8)",
+  "engine": "fallback",
+  "lead_summary": "今日全球 AI 社区与 GitHub 开源生态最新热点速览。",
+  "ai_news": [
+    {
+      "title": "Animating worlds",
+      "tag": "OpenAI News",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "tag": "OpenAI News",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "tag": "OpenAI News",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "tag": "OpenAI News",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "tag": "TechCrunch AI",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "tag": "TechCrunch AI",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    }
+  ],
+  "github_repos": [
+    {
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "stars": 4298,
+      "language": "Python",
+      "title_cn": "Python 热门开源项目",
+      "highlights": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "stars": 3889,
+      "language": "Python",
+      "title_cn": "Python 热门开源项目",
+      "highlights": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies."
+    },
+    {
+      "full_name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "stars": 2711,
+      "language": "Swift",
+      "title_cn": "Swift 热门开源项目",
+      "highlights": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+    },
+    {
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "stars": 2523,
+      "language": "Python",
+      "title_cn": "Python 热门开源项目",
+      "highlights": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 2111,
+      "language": "Go",
+      "title_cn": "Go 热门开源项目",
+      "highlights": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "full_name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "stars": 1799,
+      "language": "TypeScript",
+      "title_cn": "TypeScript 热门开源项目",
+      "highlights": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
+    }
+  ],
+  "pick_of_the_day": {
+    "title": "21ar/open-ui",
+    "reason": "近期社区星标增长迅速的代表性项目，值得点开仓库主页了解架构与用法。",
+    "url": "https://github.com/21ar/open-ui"
+  }
+}
