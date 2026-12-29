@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 13:25 (UTC+8)",
+  "engine": "gemini-3.5-flash-lite",
+  "lead_summary": "2026年终岁尾，AI在金融、动画及自动化领域的商业落地加速深入，而开源社区与安全防御正迎来技术规范与合规治理的全面升级。",
+  "ai_news": [
+    {
+      "title": "OpenAI 推出面向金融服务的 ChatGPT，搭载 GPT-6.3 Astra",
+      "tag": "大模型",
+      "summary": "该版本显著增强了金融推理与搜索能力，并集成公司筛选工具及扩展的金融数据集。它为金融机构和从业者提供了更智能、合规的专业数据洞察支持。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "OpenAI 发布 Animating worlds：为艺术家打造的可编辑 AI 动画",
+      "tag": "AI Agent",
+      "summary": "深入展示了艺术家如何利用 AI 创建并精修完全可编辑的动画。此功能将大幅降低专业动画制作门槛，提升创作效率。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "title": "OpenSSH 10.7 释出，积极适应 AI 辅助开发时代的漏洞治理",
+      "tag": "开源前沿",
+      "summary": "鉴于 AI 辅助发现漏洞的速度加快，OpenSSH 宣布将增加发布频率并优化安全更新机制。同时，默认密钥类型调整为 NIST P-384，并新增对后量子复合签名的支持。",
+      "source": "Solidot 科技",
+      "url": "https://www.solidot.org/story?sid=86280"
+    },
+    {
+      "title": "微软将照片应用底层 AI 重构代码命名为 VibePhotos",
+      "tag": "行业动态",
+      "summary": "微软官方博客承认 Windows 11 照片应用的图库功能使用 AI 进行了重构，历经 Claude Code 到 GitHub Copilot 的切换。逆向工程发现其内部源码包含多个 VibePhotos 相关命名模块。",
+      "source": "Solidot 科技",
+      "url": "https://www.solidot.org/story?sid=86278"
+    },
+    {
+      "title": "日本三省堂词典出版社公布 2026 年度词：Gyurareru（意为被 AI 抢走工作）",
+      "tag": "行业动态",
+      "summary": "该词由奇点英文发音音节与日语被动后缀组合而成，形容被不断进步的 AI 超越、淘汰的普遍社会心态。折射出大模型浪潮下普通劳动者面临的职业焦虑。",
+      "source": "OSChina 开源资讯",
+      "url": "https://www.oschina.net/news/504608"
+    },
+    {
+      "title": "川普表示将对先进 AI 芯片出口管制法案放行",
+      "tag": "硬件算力",
+      "summary": "美国总统唐纳德·特朗普表示虽然认为该出口管制法案“存在误导”，但不会行使否决权，而是让其自动成为法律。这将进一步对全球半导体及 AI 供应链格局产生深远影响。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    }
+  ],
+  "github_repos": [
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 7798,
+      "language": "Go",
+      "title_cn": "多平台 AI Agent 编排与图形客户端",
+      "highlights": "提供跨 macOS、Windows、Linux 以及移动端的统一 AI agent harness 与 GUI 客户端。极大地便利了开发者在多端部署和管理复杂的 AI 智能体工作流。"
+    },
+    {
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "stars": 2631,
+      "language": "JavaScript",
+      "title_cn": "轻量简洁的 Claude Code 桌面端插件框架",
+      "highlights": "专为 Claude Code 桌面端打造的轻量插件框架，内置反检测机制。为开发者定制和扩展 AI 编码助手功能提供了极佳的脚手架。"
+    },
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "stars": 10947,
+      "language": "Rust",
+      "title_cn": "用 Rust 编写的 Windows 11 现代任务栏与窗口切换器",
+      "highlights": "基于 Rust 打造的高性能 Windows 11 工具面板、开始菜单与窗口切换器。拥有极佳的运行效率和流畅度，适合追求极致桌面体验的用户。"
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 1817,
+      "language": "C++",
+      "title_cn": "无需虚拟机的 Android 原生运行 Windows 程序兼容层",
+      "highlights": "基于用户态 NT 内核，支持在 ARM64 架构的 Android 设备上直接运行 Windows 程序。利用 Windows 自带翻译器兼顾 x64 与 x86 应用，极具技术突破性。"
+    },
+    {
+      "full_name": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "stars": 1246,
+      "language": "Python",
+      "title_cn": "面向授权资产的 AI Web 安全评估与渗透工具包",
+      "highlights": "集成被动检查、AST 端点枚举、参数 fuzzing 及 OpenAPI 测试的自动化渗透套件。能够一键导出多格式专业安全报告，是安全工程师的实用利器。"
+    }
+  ],
+  "pick_of_the_day": {
+    "title": "yetone/alma",
+    "reason": "它无缝打通了多平台的 AI Agent 编排与图形客户端，是当前探索跨终端智能体应用部署的高效利器。花几分钟了解它，可以直观感受到下一代多端 AI 交互的落地形态。",
+    "url": "https://github.com/yetone/alma"
+  }
+}
