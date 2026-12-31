@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-30 12:22 (UTC+8)",
-  "latest_date": "2026-12-30",
+  "updated_at": "2026-12-31 12:33 (UTC+8)",
+  "latest_date": "2026-12-31",
   "dates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -10,108 +11,100 @@
     "2026-12-25"
   ],
   "latest": {
-    "date": "2026-12-30",
-    "generated_at": "2026-12-30 12:22 (UTC+8)",
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31 12:33 (UTC+8)",
     "engine": "gemini-3.5-flash-lite",
-    "lead_summary": "今日 AI 圈风云变幻：Anthropic 因 Claude 桌面端隐蔽设备扫描引发信任危机并移除模块，谷歌 Gemini 代码测试环境遭入侵失窃；同时开源界与 AI 硬件加速演进，多款突破性工具引人瞩目。",
+    "lead_summary": "今日科技圈聚焦多方大模型动态与安全风波：Anthropic 封禁涉嫌违规训练的 SpaceX，同时开源界迎来潜藏 26 年的高危 glibc 漏洞修复与丰富的跨平台终端创新。",
     "ai_news": [
       {
-        "title": "Anthropic 移除 Claude 桌面端隐蔽扫描用户设备的“Umber Finch”模块",
+        "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
         "tag": "行业动态",
-        "summary": "此前有开发者爆料称 Claude Desktop 应用内包含暗自收集设备信息的“Umber Finch”隐藏模块，执行了多达 153 项本地系统查询。在引发社区对“间谍软件”的强烈反弹和声讨后，Anthropic 目前已选择将其正式移除。",
+        "summary": "据《纽约时报》报道，SpaceX 工程师持续将 Claude 的输出导入 Grok 进行对比与训练。在被 Anthropic 发现并封禁相关访问权限后，马斯克回应称是自己主动停用了他们。",
+        "source": "OSChina 开源资讯",
+        "url": "https://www.oschina.net/news/504675"
+      },
+      {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "tag": "AI 安全",
+        "summary": "联邦调查局（FBI）正介入调查针对 Google 的网络攻击事件。黑客此前成功窃取了两个近期发布的 Gemini AI 模型的部分代码，目前 Google 正全力配合调查。",
         "source": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
       },
       {
-        "title": "谷歌官方确认：独立测试环境遭入侵，Gemini 4 模型代码被盗",
-        "tag": "大模型",
-        "summary": "谷歌通报称在 12 月 24-25 日期间，托管 Gemini 的一个独立云测试环境遭攻击者利用员工凭证漏洞入侵，拷贝了 Gemini 4 Hydrogen 和 Carbon 模型代码。谷歌已切断攻击者访问，并表示客户及训练数据未受影响，正全力追查。",
+        "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+        "tag": "行业动态",
+        "summary": "一段流出的闭门会议录音显示，Meta 首席 AI 官汪滔对创业者表示，AI 在赚钱和商业上将全面超越人类，并直言人类在技术浪潮面前显得十分被动，引发业界关于后 AI 时代的伦理热议。",
         "source": "Solidot 科技",
-        "url": "https://www.solidot.org/story?sid=86291"
+        "url": "https://www.solidot.org/story?sid=86297"
       },
       {
-        "title": "蚂蚁集团开源全双工语音模型 LLaDA3.0-Live：支持动态插话与智能交互",
-        "tag": "开源前沿",
-        "summary": "蚂蚁集团最新开源的中英双工语音模型 LLaDA3.0-Live 能够实现边说话边听取用户声音。它不仅支持用户插话打断，还能精准识别诸如“嗯”等语气词并决定是否继续播放，极大提升了语音交互的自然流畅度。",
-        "source": "OSChina 开源资讯",
-        "url": "https://www.oschina.net/news/504633"
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "tag": "大模型",
+        "summary": "OpenAI 推出了面向金融服务的全新 ChatGPT，搭载 GPT-6.3 Astra。新版本显著增强了金融推理与搜索能力，并加入了公司筛选工具及扩展金融数据集，赋能金融从业者。",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
       },
       {
-        "title": "微软使用 AI 代理重新构建 Windows 11 内置“图库”应用前端",
-        "tag": "AI Agent",
-        "summary": "微软 Windows 工程师分享了利用 AI 代理重构 Win11 照片应用“Gallery”（代码名 VibePhotos）的经历。开发团队最初在 VS Code 中结合 Claude Code 与 GitHub Copilot 进行 agentic 编程探索，推动了前端工程的创新落地。",
-        "source": "OSChina 开源资讯",
-        "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents"
-      },
-      {
-        "title": "小鹏汽车 CEO 何小鹏：人形机器人业务利润未来有望超越汽车制造",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
         "tag": "硬件算力",
-        "summary": "小鹏创始人兼 CEO 何小鹏在采访中预测，在三到四年内，公司的机器人业务所产生的利润将超过传统的汽车业务。这凸显了车企向具身智能和人形机器人赛道转型的宏大野心。",
+        "summary": "小鹏汽车创始人兼 CEO 何小鹏在采访中表示，他预计公司的 humanoid robotics（人形机器人）业务在三到四年内所产生的利润将超过汽车主业，全面加码具身智能。",
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-profitable-than-its-cars/"
       },
       {
-        "title": "索尼 PlayStation 更新隐私政策：悄然利用玩家个人数据训练 AI 数月",
-        "tag": "行业动态",
-        "summary": "索尼被曝在过去数月中，一直自动收集 PlayStation 账户的个人数据用于训练其 AI 系统，直到近期才通过更新后的隐私政策通知用户。这一迟来的透明度告知引发了玩家群体对数据隐私边界的担忧。",
-        "source": "The Verge AI",
-        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+        "tag": "AI Agent",
+        "summary": "亚马逊云科技在 re:Invent 2026 上发布了面向 Agent 的完整五层技术栈，涵盖芯片算力、数据、推理、Agent 平台与 Agentic 应用，旨在助力企业高效把 Agent 带向生产环境。",
+        "source": "OSChina 开源资讯",
+        "url": "https://www.oschina.net/news/504672"
       }
     ],
     "github_repos": [
       {
-        "full_name": "LiteLoaderCC/LiteloaderCC",
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-        "stars": 3169,
-        "language": "JavaScript",
-        "title_cn": "Claude Code 桌面端轻量插件与反检测框架",
-        "highlights": "针对近期 Claude 桌面端隐私争议应运而生的轻量级框架，内置反检测插件。为开发者提供了一个绕过限制、自定义桌面端扩展的开源解决方案。"
+        "full_name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "stars": 13409,
+        "language": "Rust",
+        "title_cn": "基于 Rust 的 Windows 11 现代化任务栏与窗口切换器",
+        "highlights": "使用 Rust 编写的现代化 Windows 11 界面面板组件，提供流畅的启动、窗口切换和任务栏定制体验，极具美观与实用性。"
       },
       {
         "full_name": "yetone/alma",
         "url": "https://github.com/yetone/alma",
-        "stars": 8096,
+        "stars": 8321,
         "language": "Go",
-        "title_cn": "多平台 AI Agent 调度及 GUI 客户端",
-        "highlights": "支持 macOS、Windows、Linux 乃至移动端的 AI Agent 统一 harness 与 GUI 客户端。有效整合多智能体工作流，大幅简化跨平台 AI 交互体验。"
+        "title_cn": "跨平台的 AI Agent 编排与 GUI 客户端",
+        "highlights": "支持 macOS、Windows、Linux 以及移动端的 AI agent 任务编排与图形客户端工具，帮助开发者轻松掌控各类复杂工作流。"
+      },
+      {
+        "full_name": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "stars": 5595,
+        "language": "JavaScript",
+        "title_cn": "单文件无头浏览器，原生支持 MCP 与自动化工具",
+        "highlights": "从零使用 Blood 编写的轻量无头浏览器，集成了 HTML、Markdown、截图、Playwright、Puppeteer 和 MCP 于单一文件，适合自动化运维和开发者调试。"
       },
       {
         "full_name": "zhinea/tinydroid",
         "url": "https://github.com/zhinea/tinydroid",
-        "stars": 2572,
-        "language": "C",
-        "title_cn": "极致轻量的单进程 Android 运行环境",
-        "highlights": "仅需 50 MB 内存即可运行完整的 Android 11 应用，无需传统虚拟机。完美支持 Windows、Linux 及主流浏览器环境。"
-      },
-      {
-        "full_name": "fursonek/smooth",
-        "url": "https://github.com/fursonek/smooth",
-        "stars": 12255,
+        "stars": 3832,
         "language": "Rust",
-        "title_cn": "Windows 11 高性能 Rust 桌面面板与任务栏",
-        "highlights": "采用 Rust 编写的现代化 Windows 11 工具栏、开始菜单与窗口切换器。为追求极速和轻量定制的桌面极客提供了完美替代方案。"
+        "title_cn": "仅需 50MB 内存的单进程轻量 Android 模拟器",
+        "highlights": "无需传统虚拟机，在单进程中直接运行 Android 11 应用，支持 Windows、Linux 及主流浏览器环境，带来极低资源开销的移动端仿真体验。"
       },
       {
         "full_name": "everettjf/PocketNT",
         "url": "https://github.com/everettjf/PocketNT",
-        "stars": 2566,
+        "stars": 3502,
         "language": "C++",
-        "title_cn": "安卓平台无虚拟机运行 Windows 程序的 NT 内核层",
-        "highlights": "通过用户态 NT 内核在 ARM64 安卓设备上直接运行 Windows 程序，利用自带转译器实现出色的原生兼容性与性能表现。"
-      },
-      {
-        "full_name": "andrew-babo/gflow4ai",
-        "url": "https://github.com/andrew-babo/gflow4ai",
-        "stars": 2071,
-        "language": "TypeScript",
-        "title_cn": "面向 AI Agent 的开源多模型图片与视频创作室",
-        "highlights": "免费开源的 Windows 创作室，允许 Claude、ChatGPT、Cursor 或任意 MCP/REST 智能体调用谷歌 Flow 账号自动生成图像与视频。"
+        "title_cn": "免虚拟机的 Android 原生运行 Windows 程序兼容层",
+        "highlights": "作为用户态 NT 内核，实现直接在 Android 上运行 Windows 程序，支持 ARM64 原生以及 x86/x64 的转译运行，为跨平台生态拓展了无限可能。"
       }
     ],
     "pick_of_the_day": {
-      "title": "LiteLoaderCC/LiteloaderCC",
-      "reason": "该项目切中当前最热门的 Claude 桌面端隐私与插件扩展痛点，内置反检测机制并极具极客极速开源风格。非常适合关注 AI 客户端生态与效率工具的开发者第一时间尝鲜。",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+      "title": "yetone/alma",
+      "reason": "它为全平台用户带来了功能强大的 AI Agent 编排与统一 GUI 客户端管理方案，非常适合希望借助图形界面高效掌控多端 AI 工作流的技术极客与开发者。",
+      "url": "https://github.com/yetone/alma"
     }
   }
 }

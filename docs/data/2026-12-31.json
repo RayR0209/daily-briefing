@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 12:33 (UTC+8)",
+  "engine": "gemini-3.5-flash-lite",
+  "lead_summary": "今日科技圈聚焦多方大模型动态与安全风波：Anthropic 封禁涉嫌违规训练的 SpaceX，同时开源界迎来潜藏 26 年的高危 glibc 漏洞修复与丰富的跨平台终端创新。",
+  "ai_news": [
+    {
+      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "tag": "行业动态",
+      "summary": "据《纽约时报》报道，SpaceX 工程师持续将 Claude 的输出导入 Grok 进行对比与训练。在被 Anthropic 发现并封禁相关访问权限后，马斯克回应称是自己主动停用了他们。",
+      "source": "OSChina 开源资讯",
+      "url": "https://www.oschina.net/news/504675"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "tag": "AI 安全",
+      "summary": "联邦调查局（FBI）正介入调查针对 Google 的网络攻击事件。黑客此前成功窃取了两个近期发布的 Gemini AI 模型的部分代码，目前 Google 正全力配合调查。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+      "tag": "行业动态",
+      "summary": "一段流出的闭门会议录音显示，Meta 首席 AI 官汪滔对创业者表示，AI 在赚钱和商业上将全面超越人类，并直言人类在技术浪潮面前显得十分被动，引发业界关于后 AI 时代的伦理热议。",
+      "source": "Solidot 科技",
+      "url": "https://www.solidot.org/story?sid=86297"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "tag": "大模型",
+      "summary": "OpenAI 推出了面向金融服务的全新 ChatGPT，搭载 GPT-6.3 Astra。新版本显著增强了金融推理与搜索能力，并加入了公司筛选工具及扩展金融数据集，赋能金融从业者。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "tag": "硬件算力",
+      "summary": "小鹏汽车创始人兼 CEO 何小鹏在采访中表示，他预计公司的 humanoid robotics（人形机器人）业务在三到四年内所产生的利润将超过汽车主业，全面加码具身智能。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-profitable-than-its-cars/"
+    },
+    {
+      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+      "tag": "AI Agent",
+      "summary": "亚马逊云科技在 re:Invent 2026 上发布了面向 Agent 的完整五层技术栈，涵盖芯片算力、数据、推理、Agent 平台与 Agentic 应用，旨在助力企业高效把 Agent 带向生产环境。",
+      "source": "OSChina 开源资讯",
+      "url": "https://www.oschina.net/news/504672"
+    }
+  ],
+  "github_repos": [
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "stars": 13409,
+      "language": "Rust",
+      "title_cn": "基于 Rust 的 Windows 11 现代化任务栏与窗口切换器",
+      "highlights": "使用 Rust 编写的现代化 Windows 11 界面面板组件，提供流畅的启动、窗口切换和任务栏定制体验，极具美观与实用性。"
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 8321,
+      "language": "Go",
+      "title_cn": "跨平台的 AI Agent 编排与 GUI 客户端",
+      "highlights": "支持 macOS、Windows、Linux 以及移动端的 AI agent 任务编排与图形客户端工具，帮助开发者轻松掌控各类复杂工作流。"
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "stars": 5595,
+      "language": "JavaScript",
+      "title_cn": "单文件无头浏览器，原生支持 MCP 与自动化工具",
+      "highlights": "从零使用 Blood 编写的轻量无头浏览器，集成了 HTML、Markdown、截图、Playwright、Puppeteer 和 MCP 于单一文件，适合自动化运维和开发者调试。"
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 3832,
+      "language": "Rust",
+      "title_cn": "仅需 50MB 内存的单进程轻量 Android 模拟器",
+      "highlights": "无需传统虚拟机，在单进程中直接运行 Android 11 应用，支持 Windows、Linux 及主流浏览器环境，带来极低资源开销的移动端仿真体验。"
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 3502,
+      "language": "C++",
+      "title_cn": "免虚拟机的 Android 原生运行 Windows 程序兼容层",
+      "highlights": "作为用户态 NT 内核，实现直接在 Android 上运行 Windows 程序，支持 ARM64 原生以及 x86/x64 的转译运行，为跨平台生态拓展了无限可能。"
+    }
+  ],
+  "pick_of_the_day": {
+    "title": "yetone/alma",
+    "reason": "它为全平台用户带来了功能强大的 AI Agent 编排与统一 GUI 客户端管理方案，非常适合希望借助图形界面高效掌控多端 AI 工作流的技术极客与开发者。",
+    "url": "https://github.com/yetone/alma"
+  }
+}
