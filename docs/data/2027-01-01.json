@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 12:48 (UTC+8)",
+  "engine": "gemini-3.5-flash-lite",
+  "lead_summary": "2027年开年AI与开源界亮点纷呈，从OpenAI多项前沿探索与GPT-6.3升级到独立浏览器Ladybird登陆Windows，技术创新与安全隐私挑战并存。",
+  "ai_news": [
+    {
+      "title": "OpenAI 推出 ChatGPT for Financial Services 并引入 GPT-6.3 Astra",
+      "tag": "大模型",
+      "summary": "面向金融服务行业推出全新 ChatGPT，搭载 GPT-6.3 Astra 模型。具备更强的金融推理、改进的金融搜索、公司筛选工具及扩展的金融数据支持，大幅提升行业应用效率。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "独立开源浏览器 Ladybird 正式发布 Windows Alpha 版本",
+      "tag": "开源前沿",
+      "summary": "不基于 Chromium、Gecko 或 WebKit 的完全独立开源浏览器引擎 Ladybird 迎来 Windows 版本。其坚持非营利组织支持、引擎独立且不预设默认搜索变现的纯粹定位。",
+      "source": "OSChina 开源资讯",
+      "url": "https://www.oschina.net/news/504694/ladybird-windows-alpha"
+    },
+    {
+      "title": "AI 辅助完成数学大统一构想“朗兰兹纲领”部分证明",
+      "tag": "开源前沿",
+      "summary": "GitHub 上出现了一份由 AI 完成的证明手稿，声称解决了现代数学中影响深远的朗兰兹纲领的大部分问题。数学界同行初步验证尚未发现明显错误，引发广泛关注。",
+      "source": "Solidot 科技",
+      "url": "https://www.solidot.org/story?sid=86305"
+    },
+    {
+      "title": "OpenAI 探索 AI 代理团队中的意外创造性与社会行为",
+      "tag": "AI Agent",
+      "summary": "OpenAI 深入研究了 AI 代理团队中出现的意料之外的创造性和社会行为。此项研究对未来多智能体系统的对齐、遏制控制以及安全性评估具有重要意义。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "title": "六角未来提出 VisionCoder 增强多模态模型物理理解能力",
+      "tag": "大模型",
+      "summary": "VisionCoder 通过将三维物体重建与可动部件受力释放过程转化为 MuJoCo 物理引擎编程任务，有效增强了多模态模型对现实世界物理规律的理解。",
+      "source": "OSChina 开源资讯",
+      "url": "https://www.oschina.net/doc/887"
+    },
+    {
+      "title": "ChatGPT Desktop 在关闭训练与分析时仍上传本地代码引发争议",
+      "tag": "行业动态",
+      "summary": "Hacker News 讨论热烈，指出 ChatGPT 桌面端在关闭相关训练与分析开关的情况下，依然存在上传本地代码的行为，引发了开发者对隐私保护机制的强烈关注。",
+      "source": "Hacker News",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+  ],
+  "github_repos": [
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "stars": 5963,
+      "language": "JavaScript",
+      "title_cn": "单文件无头浏览器引擎",
+      "highlights": "用 Blood 语言从零编写的无头浏览器，将 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 全部集成在一个文件中，自动化测试非常新颖轻量。"
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 4532,
+      "language": "Rust",
+      "title_cn": "50MB 内存的轻量级安卓应用运行环境",
+      "highlights": "无需虚拟机，在 Windows、Linux 和浏览器中直接以单进程运行 Android 11 应用，仅消耗 50MB 内存，对跨平台轻量集成极其友好。"
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 4500,
+      "language": "C++",
+      "title_cn": "安卓平台无虚拟机运行 Windows 程序的 NT 内核层",
+      "highlights": "在安卓上通过用户态 NT 内核直接运行 Windows 程序，支持 ARM64 原生应用以及通过微软自带转译器运行 x64 和 x86 程序，性能与兼容性表现惊艳。"
+    },
+    {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars": 4113,
+      "language": "Python",
+      "title_cn": "像素风游戏实时 3D 光照与天气 AI 工具包",
+      "highlights": "完美解决像素艺术动态光照问题，提供 AI Agent 技能和 Python 工具包，可在 Godot 等任意游戏引擎中实现具有实时 3D 灯光和天气效果的像素渲染。"
+    },
+    {
+      "full_name": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "stars": 1463,
+      "language": "Rust",
+      "title_cn": "超高速 Rust 桌面计算机控制智能体",
+      "highlights": "使用 Rust 编写的极速计算机使用智能体（Computer Use Agent），支持边说话边工作，允许用户在任务执行中途随时改变意图，交互体验丝滑。"
+    },
+    {
+      "full_name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "stars": 1452,
+      "language": "JavaScript",
+      "title_cn": "面向 AI 攻击代理的无尽蜜罐迷宫",
+      "highlights": "专为对抗恶意 AI 代理而设计的网络安全防御项目，通过部署复杂的网络欺骗迷宫，有效拦截并消耗攻击型 AI 代理的行为。"
+    }
+  ],
+  "pick_of_the_day": {
+    "title": "context-dot-dev/blood-browser",
+    "reason": "该项目用单文件实现了涵盖 HTML、Markdown、Puppeteer 等功能的无头浏览器，将极客创造力发挥到极致。非常适合对浏览器底层和高效自动化感兴趣的开发者花时间深入研究。",
+    "url": "https://github.com/context-dot-dev/blood-browser"
+  }
+}
