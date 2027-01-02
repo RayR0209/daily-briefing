@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 12:17 (UTC+8)",
+  "engine": "gemini-3.5-flash-lite",
+  "lead_summary": "开源大模型向2.6万亿参数全尺寸迈进，而AI深度改变编程与智能体自主行为的同时，也引发了供应链安全与数据隐私的新反思。",
+  "ai_news": [
+    {
+      "title": "美国 River AI 发布 2.66 万亿参数开源权重模型 River-1-Base",
+      "tag": "开源前沿",
+      "summary": "美国 River AI 推出了参数量高达 2.66 万亿的开放权重基础模型 River-1-Base。该模型拥有 528 亿激活参数和 1M 级别的上下文窗口，旨在打破此前大模型多由中国公司主导的超大开源格局，提供可媲美闭源前沿模型的强大实力。",
+      "source": "Solidot 科技",
+      "url": "https://www.solidot.org/story?sid=86315"
+    },
+    {
+      "title": "2026年被指为程序员停止手写代码元年，智能体成开发主力",
+      "tag": "行业动态",
+      "summary": "科技评论指出 2026 年是软件开发史上转折性的一年，前沿大模型让开发者彻底摆脱了手写代码。程序员只需下达需求与监控流程，智能体就能自动化搞定代码编写、测试及 Bug 修复，将人类开发者的主要瓶颈直接转变为想象力。",
+      "source": "Solidot 科技",
+      "url": "https://www.solidot.org/story?sid=86317"
+    },
+    {
+      "title": "OpenAI 探讨 AI 代理群体中意外出现的创造性与社交行为",
+      "tag": "AI Agent",
+      "summary": "OpenAI 最新研究显示，在多个 AI 智能体组成的团队中，观察到了意外的复杂社交及创造性行为。这对于未来多智能体系统的对齐、控制以及安全性边界探索，提供了极具价值的现实警示。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "title": "Anthropic 承认无意中将 Claude 聊天与定位数据发送给第三方",
+      "tag": "行业动态",
+      "summary": "Anthropic 近期更新确认，过去两年多时间里，“无意中”将用户的 Claude 聊天标题和定位数据传给了第三方防欺诈平台 Sift。公司坦言此举超出了必要范畴且本不该发生，再次引发了公众对大模型隐私保护的关注。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "title": "Plaud 语音记录仪遭遇严重数据泄露，黑客获取用户私密对话",
+      "tag": "行业动态",
+      "summary": "热门 AI 语音记录仪品牌 Plaud 遭遇数据安全黑客攻击，黑客成功窃取并访问了用户的私密录音、文字转录以及 AI 总结数据。这一事件对主打隐私与便捷的随身 AI 硬件敲响了强烈的安全警钟。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "title": "六角未来推出 VisionCoder 增强多模态模型的物理世界理解力",
+      "tag": "开源前沿",
+      "summary": "六角未来团队推出了 VisionCoder，通过将多模态视频观察转化为三维物体重建与编程任务，让模型在 MuJoCo 物理引擎中生成仿真程序。该技术极大增强了 AI 对现实世界物理运动规律和因果关系的理解能力。",
+      "source": "OSChina 开源资讯",
+      "url": "https://www.oschina.net/doc/887"
+    }
+  ],
+  "github_repos": [
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 5545,
+      "language": "Rust",
+      "title_cn": "仅需 50MB 内存的单进程轻量 Android 模拟器",
+      "highlights": "不依赖传统虚拟机，能在 Windows、Linux 及浏览器中单进程运行 Android 11 应用。采用 Rust 编写，资源消耗极低，非常适合轻量级跨平台测试与网页端 Android 体验。"
+    },
+    {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars": 5403,
+      "language": "Python",
+      "title_cn": "面向游戏引擎与 AI 智能体的像素风实时 3D 光照与天气工具包",
+      "highlights": "完美解决了像素美术的动态光照难题，不仅提供 Python 工具包，还可作为 AI Agent 的专属技能。支持在 Godot 等游戏引擎中实现惊艳的实时 3D 光影与天气表现。"
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 5380,
+      "language": "C++",
+      "title_cn": "无需虚拟机的 Android 原生 Windows 程序运行层",
+      "highlights": "通过用户态 NT 内核在 ARM64 安卓手机上直接运行 Windows 程序，原生支持 ARM64 并借助 Windows 自带翻译器支持 x86/x64。打破了移动端与桌面端的传统边界。"
+    },
+    {
+      "full_name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "stars": 2567,
+      "language": "JavaScript",
+      "title_cn": "专为 AI 攻击代理设计的无尽蜜罐迷宫",
+      "highlights": "一款面向 AI 安全领域的网络欺骗工具，能够构建错综复杂的陷阱来迷惑和消耗恶意 AI 攻击智能体。对于研究 AI 安全防护和自动化攻防对抗的开发者极具实用价值。"
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 2179,
+      "language": "TypeScript",
+      "title_cn": "让各类主流 AI Agent 自由调用 Google 账号生成图影的工作室",
+      "highlights": "一个免费开源的 Windows 客户端工作室，允许 Claude、ChatGPT、Cursor 等任意 MCP/REST 智能体直接调用 Google Flow 账号创作图像和视频。大幅提升了多模态智能体的内容生产力。"
+    }
+  ],
+  "pick_of_the_day": {
+    "title": "River-1-Base 开源模型",
+    "reason": "它是由美国 River AI 推出的 2.66 万亿超大参数开放权重模型，向全球开源大模型的第一梯队发起强力冲击。花几分钟了解它的架构和激活参数设计，能帮你准确把握当前开源 AI 军备竞赛的最新天花板。",
+    "url": "https://river.ai/river-1-base"
+  }
+}
